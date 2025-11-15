@@ -1,5 +1,6 @@
 "use client";
 import Header from "@/components/Header";
+import Perfil from "@/components/Perfil";
 import { ThemeSwitcher } from "@/components/theme-switcher";
 import axios from "axios";
 import { useEffect, useMemo, useState } from "react";
@@ -62,7 +63,9 @@ export default function Home() {
 				</div>
 			) : (
 				<main className="max-w-5xl mx-auto p-5 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
-					{filteredProfiles.map((profile) => profile.nome)}
+					{filteredProfiles.map((profile) => (
+						<Perfil key={profile.id} perfil={profile} />
+					))}
 				</main>
 			)}
 		</>
