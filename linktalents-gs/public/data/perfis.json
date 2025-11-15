@@ -1772,11 +1772,7 @@
 		"nome": "Paulo Queiroz",
 		"foto": "https://picsum.photos/400/600?random=54",
 		"cargo": "Especialista em Cloud Security",
-		"skills_principais": [
-			"Cloud Security Posture Management (CSPM)",
-			"AWS Security",
-			"Compliance"
-		],
+		"skills_principais": ["Cloud Security", "AWS Security", "Compliance"],
 		"detalhes": {
 			"pessoal_academico": {
 				"email": "paulo.queiroz@security.com",

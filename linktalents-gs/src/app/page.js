@@ -48,7 +48,7 @@ export default function Home() {
 
 	const filteredProfiles = useMemo(() => {
 		return filterProfiles(profilesData, searchTerm);
-	}, [searchTerm]);
+	}, [searchTerm, profilesData]);
 
 	return (
 		<>

@@ -37,11 +37,119 @@ export default function Perfil({ perfil }) {
 					</div>
 				</Button>
 			</DialogTrigger>
-			<DialogContent>
+			<DialogContent
+				className="
+          max-h-[90vh] 
+          overflow-y-auto 
+          md:max-w-xl 
+          md:max-h-[80vh]
+        "
+			>
 				<DialogHeader>
-					<DialogTitle>{perfil.nome}</DialogTitle>
-					<DialogDescription>{perfil.cargo}</DialogDescription>
+					<DialogTitle
+						className={"flex flex-col items-center gap-2 justify-center"}
+					>
+						<Avatar className={"w-20 h-20"}>
+							<AvatarImage src={perfil.foto} />
+							<AvatarFallback>
+								{perfil.nome.substring(0, 2).toUpperCase()}
+							</AvatarFallback>
+						</Avatar>
+
+						<Label>{perfil.nome}</Label>
+						<Label className={"text-wrap"}>{perfil.cargo}</Label>
+					</DialogTitle>
+					<DialogDescription className={" mt-3 flex justify-center gap-1"}>
+						{perfil.skills_principais.map((skill, index) => (
+							<Badge key={index}>{skill}</Badge>
+						))}
+					</DialogDescription>
 				</DialogHeader>
+
+				<div className="p-5 border rounded-xl gap-2 flex flex-col text-sm md:text-md">
+					<Label className="font-bold text-lg">Contato</Label>
+					<ul className="mt">
+						<li>
+							<strong>Telefone:</strong>{" "}
+							{perfil.detalhes.pessoal_academico.telefone}
+						</li>
+						<li>
+							<strong>Email:</strong> {perfil.detalhes.pessoal_academico.email}
+						</li>
+						<li>
+							<strong>Formação Acadêmica:</strong>{" "}
+							{perfil.detalhes.pessoal_academico.formacao}
+						</li>
+					</ul>
+				</div>
+				<div className="p-5 border rounded-xl gap-2 flex flex-col">
+					<Label className="font-bold text-lg">
+						Experiências e habilidades
+					</Label>
+					<ul className="flex flex-col items-baseline gap-2">
+						<li>
+							<strong>Experiencia:</strong>{" "}
+							{perfil.detalhes.experiencias_habilidades.experiencia}
+						</li>
+						<li>
+							<strong>Habilidades técnicas:</strong>{" "}
+							{
+								<ul className="flex gap-1 flex-wrap">
+									{perfil.detalhes.experiencias_habilidades.habilidades_tecnicas.map(
+										(h, index) => (
+											<Badge key={index}>{h}</Badge>
+										)
+									)}
+								</ul>
+							}
+						</li>
+						<li>
+							<strong>Ferramentas:</strong>{" "}
+							{
+								<ul className="flex gap-1 flex-wrap">
+									{perfil.detalhes.experiencias_habilidades.ferramentas.map(
+										(f, index) => (
+											<Badge key={index}>{f}</Badge>
+										)
+									)}
+								</ul>
+							}
+						</li>
+					</ul>
+				</div>
+				<div className="p-5 border rounded-xl gap-2 flex flex-col">
+					<Label className="font-bold text-lg">Softskills e Hobbies</Label>
+					<ul className="flex flex-col items-baseline gap-2">
+						<li>
+							<strong>Softkills:</strong>{" "}
+							{
+								<ul className="flex gap-1 flex-wrap">
+									{perfil.detalhes.soft_skills_hobbies.soft_skills.map(
+										(s, index) => (
+											<Badge key={index}>{s}</Badge>
+										)
+									)}
+								</ul>
+							}
+						</li>
+						<li>
+							<strong>Hobbies:</strong>{" "}
+							{
+								<ul className="flex gap-1 flex-wrap">
+									{perfil.detalhes.soft_skills_hobbies.hobbies.map(
+										(h, index) => (
+											<Badge key={index}>{h}</Badge>
+										)
+									)}
+								</ul>
+							}
+						</li>
+					</ul>
+				</div>
+				<div className="p-5 border rounded-xl gap-2 flex flex-col">
+					<Button>Recomendar Perfil</Button>
+					<Button>Enviar Mensagem</Button>
+				</div>
 			</DialogContent>
 		</Dialog>
 	);
