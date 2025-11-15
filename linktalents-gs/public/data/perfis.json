@@ -1,0 +1,2028 @@
+[
+	{
+		"id": 1,
+		"nome": "Ricardo Almeida",
+		"foto": "https://picsum.photos/400/600?random=1",
+		"cargo": "Desenvolvedor Backend Sênior",
+		"skills_principais": ["Node.js", "AWS Lambda", "PostgreSQL"],
+		"detalhes": {
+			"pessoal_academico": {
+				"email": "ricardo.almeida@tech.com",
+				"telefone": "(11) 98765-4321",
+				"data_nascimento": "1990-03-15",
+				"formacao": "Mestrado em Engenharia de Software, USP"
+			},
+			"experiencias_habilidades": {
+				"experiencia": "8 anos desenvolvendo microsserviços e sistemas distribuídos de alta performance.",
+				"habilidades_tecnicas": [
+					"Typescript",
+					"Docker",
+					"Kubernetes",
+					"Redis",
+					"Kafka"
+				],
+				"ferramentas": ["VS Code", "GitHub Actions", "Jira", "Datadog"]
+			},
+			"soft_skills_hobbies": {
+				"soft_skills": [
+					"Liderança Técnica",
+					"Resolução de Conflitos",
+					"Pensamento Sistêmico"
+				],
+				"hobbies": [
+					"Ciclismo de longa distância",
+					"Cervejaria artesanal",
+					"Desenvolvimento Open Source"
+				]
+			}
+		}
+	},
+	{
+		"id": 2,
+		"nome": "Sofia Oliveira",
+		"foto": "https://picsum.photos/400/600?random=2",
+		"cargo": "Designer UX/UI Pleno",
+		"skills_principais": ["Figma", "Design System", "Pesquisa UX"],
+		"detalhes": {
+			"pessoal_academico": {
+				"email": "sofia.oliveira@design.com",
+				"telefone": "(21) 99876-5432",
+				"data_nascimento": "1995-11-20",
+				"formacao": "Bacharelado em Design Gráfico, ESPM"
+			},
+			"experiencias_habilidades": {
+				"experiencia": "4 anos focada na criação de interfaces intuitivas e testes de usabilidade em e-commerce.",
+				"habilidades_tecnicas": [
+					"Prototipagem de Alta Fidelidade",
+					"Adobe XD",
+					"Miro",
+					"Design Thinking"
+				],
+				"ferramentas": ["Figma", "Zeroheight", "UserTesting", "Maze"]
+			},
+			"soft_skills_hobbies": {
+				"soft_skills": [
+					"Empatia",
+					"Comunicação Visual",
+					"Colaboração Interdisciplinar"
+				],
+				"hobbies": ["Ilustração digital", "Fotografia analógica", "Viagens"]
+			}
+		}
+	},
+	{
+		"id": 3,
+		"nome": "Lucas Ferreira",
+		"foto": "https://picsum.photos/400/600?random=3",
+		"cargo": "Engenheiro de Dados Júnior",
+		"skills_principais": ["Python", "Pandas", "SQL"],
+		"detalhes": {
+			"pessoal_academico": {
+				"email": "lucas.ferreira@data.com",
+				"telefone": "(31) 97654-3210",
+				"data_nascimento": "1998-08-01",
+				"formacao": "Graduação em Engenharia da Computação, UFMG"
+			},
+			"experiencias_habilidades": {
+				"experiencia": "1 ano e meio auxiliando na construção e manutenção de pipelines ETL.",
+				"habilidades_tecnicas": [
+					"Airflow",
+					"Google Cloud Platform (GCP)",
+					"Data Lakes",
+					"R"
+				],
+				"ferramentas": ["Jupyter Notebooks", "Git", "DBeaver"]
+			},
+			"soft_skills_hobbies": {
+				"soft_skills": ["Curiosidade", "Foco em Detalhes", "Raciocínio Lógico"],
+				"hobbies": [
+					"Jogos de tabuleiro",
+					"Corrida de rua",
+					"Programação competitiva"
+				]
+			}
+		}
+	},
+	{
+		"id": 4,
+		"nome": "Camila Guedes",
+		"foto": "https://picsum.photos/400/600?random=4",
+		"cargo": "Analista QA Automação",
+		"skills_principais": ["Selenium", "Cypress", "JavaScript"],
+		"detalhes": {
+			"pessoal_academico": {
+				"email": "camila.guedes@qa.com",
+				"telefone": "(41) 96543-2109",
+				"data_nascimento": "1994-07-10",
+				"formacao": "Tecnólogo em Análise e Desenvolvimento de Sistemas, PUC-PR"
+			},
+			"experiencias_habilidades": {
+				"experiencia": "5 anos de experiência em testes funcionais e criação de frameworks de automação.",
+				"habilidades_tecnicas": [
+					"Testes de Performance (JMeter)",
+					"CI/CD",
+					"Cucumber/Gherkin",
+					"Postman"
+				],
+				"ferramentas": ["Azure DevOps", "TestRail", "IntelliJ"]
+			},
+			"soft_skills_hobbies": {
+				"soft_skills": [
+					"Pensamento Crítico",
+					"Atenção a Padrões",
+					"Persistência"
+				],
+				"hobbies": ["Meditação", "Leitura de suspense", "Escalada"]
+			}
+		}
+	},
+	{
+		"id": 5,
+		"nome": "Gustavo Rocha",
+		"foto": "https://picsum.photos/400/600?random=5",
+		"cargo": "Product Manager",
+		"skills_principais": ["Scrum", "Roadmapping", "Análise de Mercado"],
+		"detalhes": {
+			"pessoal_academico": {
+				"email": "gustavo.rocha@product.com",
+				"telefone": "(51) 95432-1098",
+				"data_nascimento": "1988-02-28",
+				"formacao": "MBA em Gestão Estratégica, FGV"
+			},
+			"experiencias_habilidades": {
+				"experiencia": "7 anos liderando a estratégia de produtos SaaS B2B, focando em crescimento e retenção.",
+				"habilidades_tecnicas": [
+					"Google Analytics",
+					"SQL Básico",
+					"Design Sprint",
+					"Priorização (RICE/MoSCoW)"
+				],
+				"ferramentas": ["Miro", "Jira", "Aha!", "Mixpanel"]
+			},
+			"soft_skills_hobbies": {
+				"soft_skills": [
+					"Visão Estratégica",
+					"Negociação",
+					"Comunicação com Stakeholders"
+				],
+				"hobbies": ["Surf", "Tocar bateria", "Aprender sobre filosofia"]
+			}
+		}
+	},
+	{
+		"id": 6,
+		"nome": "Fernanda Santos",
+		"foto": "https://picsum.photos/400/600?random=6",
+		"cargo": "Especialista em Cloud (Azure)",
+		"skills_principais": ["Azure DevOps", "Terraform", "Networking"],
+		"detalhes": {
+			"pessoal_academico": {
+				"email": "fernanda.santos@cloud.com",
+				"telefone": "(61) 94321-0987",
+				"data_nascimento": "1991-12-05",
+				"formacao": "Certificação Microsoft Azure Solutions Architect"
+			},
+			"experiencias_habilidades": {
+				"experiencia": "6 anos projetando e implementando soluções de infraestrutura como código (IaC) no Azure.",
+				"habilidades_tecnicas": [
+					"Monitoramento (Prometheus/Grafana)",
+					"Shell Scripting",
+					"Segurança em Nuvem"
+				],
+				"ferramentas": ["Azure CLI", "PowerShell", "GitLab CI"]
+			},
+			"soft_skills_hobbies": {
+				"soft_skills": [
+					"Gestão de Risco",
+					"Precisão Técnica",
+					"Trabalho Sob Pressão"
+				],
+				"hobbies": ["Jogos RPG", "Modelismo", "Podcast sobre cibersegurança"]
+			}
+		}
+	},
+	{
+		"id": 7,
+		"nome": "Thiago Borges",
+		"foto": "https://picsum.photos/400/600?random=7",
+		"cargo": "Desenvolvedor Frontend Pleno",
+		"skills_principais": ["React", "Next.js", "Tailwind CSS"],
+		"detalhes": {
+			"pessoal_academico": {
+				"email": "thiago.borges@web.com",
+				"telefone": "(71) 93210-9876",
+				"data_nascimento": "1996-06-25",
+				"formacao": "Análise e Desenvolvimento de Sistemas, Estácio"
+			},
+			"experiencias_habilidades": {
+				"experiencia": "3 anos criando aplicações escaláveis, com foco em performance e SEO.",
+				"habilidades_tecnicas": [
+					"Redux Toolkit",
+					"TypeScript",
+					"Jest/RTL",
+					"Web Accessibility"
+				],
+				"ferramentas": ["Vite", "ESLint", "Prettier", "Netlify"]
+			},
+			"soft_skills_hobbies": {
+				"soft_skills": ["Adaptabilidade", "Proatividade", "Foco em Resultado"],
+				"hobbies": ["Música eletrônica", "Academia", "Assistir animes"]
+			}
+		}
+	},
+	{
+		"id": 8,
+		"nome": "Mariana Costa",
+		"foto": "https://picsum.photos/400/600?random=8",
+		"cargo": "Analista de Segurança da Informação",
+		"skills_principais": [
+			"Análise de Vulnerabilidades",
+			"Pentest",
+			"Firewalls"
+		],
+		"detalhes": {
+			"pessoal_academico": {
+				"email": "mariana.costa@security.com",
+				"telefone": "(81) 92109-8765",
+				"data_nascimento": "1993-01-18",
+				"formacao": "Pós-graduação em Segurança Ofensiva, FIAP"
+			},
+			"experiencias_habilidades": {
+				"experiencia": "5 anos protegendo ambientes corporativos e realizando auditorias de segurança.",
+				"habilidades_tecnicas": [
+					"OWASP Top 10",
+					"SIEM Tools",
+					"Certificações CISSP/CEH"
+				],
+				"ferramentas": ["Nmap", "Wireshark", "Metasploit", "Burp Suite"]
+			},
+			"soft_skills_hobbies": {
+				"soft_skills": ["Integridade", "Discrição", "Rigor Técnico"],
+				"hobbies": [
+					"Defesa pessoal",
+					"Leitura sobre criptografia",
+					"Caminhadas"
+				]
+			}
+		}
+	},
+	{
+		"id": 9,
+		"nome": "Pedro Dantas",
+		"foto": "https://picsum.photos/400/600?random=9",
+		"cargo": "Cientista de Dados Sênior",
+		"skills_principais": ["Machine Learning", "Scikit-learn", "BigQuery"],
+		"detalhes": {
+			"pessoal_academico": {
+				"email": "pedro.dantas@ia.com",
+				"telefone": "(91) 91098-7654",
+				"data_nascimento": "1986-09-02",
+				"formacao": "Doutorado em Estatística, UNICAMP"
+			},
+			"experiencias_habilidades": {
+				"experiencia": "10 anos desenvolvendo modelos preditivos e soluções de Inteligência Artificial.",
+				"habilidades_tecnicas": [
+					"TensorFlow/PyTorch",
+					"NLP",
+					"Model Deployment",
+					"MLOps"
+				],
+				"ferramentas": ["Databricks", "SageMaker", "Git", "Tableau"]
+			},
+			"soft_skills_hobbies": {
+				"soft_skills": [
+					"Visão Analítica",
+					"Comunicação de Resultados",
+					"Mentoria"
+				],
+				"hobbies": ["Escrita criativa", "Fotografia de paisagens", "Tênis"]
+			}
+		}
+	},
+	{
+		"id": 10,
+		"nome": "Vanessa Mello",
+		"foto": "https://picsum.photos/400/600?random=10",
+		"cargo": "Desenvolvedora Mobile (Flutter)",
+		"skills_principais": ["Flutter", "Dart", "Firebase"],
+		"detalhes": {
+			"pessoal_academico": {
+				"email": "vanessa.mello@mobile.com",
+				"telefone": "(12) 90987-6543",
+				"data_nascimento": "1997-04-22",
+				"formacao": "Ciência da Computação, ITA"
+			},
+			"experiencias_habilidades": {
+				"experiencia": "3 anos criando e publicando aplicativos cross-platform para Android e iOS.",
+				"habilidades_tecnicas": [
+					"Provider/Riverpod",
+					"Testes Unitários e de Widget",
+					"APIs RESTful"
+				],
+				"ferramentas": ["Android Studio", "Xcode", "Postman", "Bitrise"]
+			},
+			"soft_skills_hobbies": {
+				"soft_skills": [
+					"Proatividade",
+					"Velocidade de Execução",
+					"Resolução de Bugs"
+				],
+				"hobbies": [
+					"Yoga",
+					"Escalada indoor",
+					"Podcasts de desenvolvimento pessoal"
+				]
+			}
+		}
+	},
+	{
+		"id": 11,
+		"nome": "André Castro",
+		"foto": "https://picsum.photos/400/600?random=11",
+		"cargo": "Engenheiro DevOps Pleno",
+		"skills_principais": ["Terraform", "Kubernetes", "GitOps"],
+		"detalhes": {
+			"pessoal_academico": {
+				"email": "andre.castro@devops.com",
+				"telefone": "(13) 98765-4320",
+				"data_nascimento": "1993-02-10",
+				"formacao": "Engenharia de Redes, UNESP"
+			},
+			"experiencias_habilidades": {
+				"experiencia": "5 anos automatizando infraestrutura e pipelines CI/CD em ambientes multi-cloud.",
+				"habilidades_tecnicas": [
+					"Ansible",
+					"Helm",
+					"Cloudflare",
+					"Bash Scripting"
+				],
+				"ferramentas": ["ArgoCD", "Jenkins", "VS Code", "Prometheus"]
+			},
+			"soft_skills_hobbies": {
+				"soft_skills": [
+					"Otimização",
+					"Comunicação Técnica Clara",
+					"Foco em Resiliência"
+				],
+				"hobbies": [
+					"Esportes aquáticos",
+					"Jogos de estratégia",
+					"Música instrumental"
+				]
+			}
+		}
+	},
+	{
+		"id": 12,
+		"nome": "Patrícia Lima",
+		"foto": "https://picsum.photos/400/600?random=12",
+		"cargo": "Desenvolvedora Frontend Júnior",
+		"skills_principais": ["HTML5", "CSS3", "React"],
+		"detalhes": {
+			"pessoal_academico": {
+				"email": "patricia.lima@web.com",
+				"telefone": "(14) 99876-5431",
+				"data_nascimento": "2000-07-28",
+				"formacao": "Tecnólogo em Desenvolvimento Web, Fatec"
+			},
+			"experiencias_habilidades": {
+				"experiencia": "1 ano e meio desenvolvendo e dando manutenção em componentes de interface de usuário.",
+				"habilidades_tecnicas": [
+					"SASS/LESS",
+					"JavaScript ES6+",
+					"Git Flow Básico",
+					"Webpack"
+				],
+				"ferramentas": ["Visual Studio", "Bootstrap", "Trello"]
+			},
+			"soft_skills_hobbies": {
+				"soft_skills": [
+					"Aprendizado Rápido",
+					"Disposição",
+					"Trabalho em Equipe"
+				],
+				"hobbies": ["Desenho", "Assistir séries documentais", "Cozinhar"]
+			}
+		}
+	},
+	{
+		"id": 13,
+		"nome": "Roberto Silva",
+		"foto": "https://picsum.photos/400/600?random=13",
+		"cargo": "Analista de Suporte Técnico",
+		"skills_principais": ["ITIL", "Redes", "Windows Server"],
+		"detalhes": {
+			"pessoal_academico": {
+				"email": "roberto.silva@suporte.com",
+				"telefone": "(15) 97654-3210",
+				"data_nascimento": "1983-11-05",
+				"formacao": "Técnico em Redes de Computadores, Senac"
+			},
+			"experiencias_habilidades": {
+				"experiencia": "15 anos de atendimento e resolução de incidentes de TI de nível 1 e 2.",
+				"habilidades_tecnicas": [
+					"Active Directory",
+					"Virtualização (VMware)",
+					"Linux Básico",
+					"VoIP"
+				],
+				"ferramentas": ["Zendesk", "ServiceNow", "TeamViewer"]
+			},
+			"soft_skills_hobbies": {
+				"soft_skills": ["Paciência", "Foco no Cliente", "Calma Sob Pressão"],
+				"hobbies": ["Montar PCs", "Pesca", "Música sertaneja"]
+			}
+		}
+	},
+	{
+		"id": 14,
+		"nome": "Laura Martins",
+		"foto": "https://picsum.photos/400/600?random=14",
+		"cargo": "Consultora de ERP (SAP)",
+		"skills_principais": ["SAP FI/CO", "MM", "Business Process"],
+		"detalhes": {
+			"pessoal_academico": {
+				"email": "laura.martins@erp.com",
+				"telefone": "(16) 96543-2109",
+				"data_nascimento": "1978-01-20",
+				"formacao": "Administração de Empresas, Mackenzie"
+			},
+			"experiencias_habilidades": {
+				"experiencia": "20 anos implementando e customizando módulos SAP em grandes indústrias.",
+				"habilidades_tecnicas": [
+					"ABAP Básico",
+					"Rollouts Internacionais",
+					"Documentação Funcional"
+				],
+				"ferramentas": ["SAP ECC", "S/4HANA", "MS Office"]
+			},
+			"soft_skills_hobbies": {
+				"soft_skills": [
+					"Comunicação Intercultural",
+					"Negociação",
+					"Orientação a Resultados"
+				],
+				"hobbies": ["Jardinagem", "Viagens de carro", "Degustação de vinhos"]
+			}
+		}
+	},
+	{
+		"id": 15,
+		"nome": "Felipe Gomes",
+		"foto": "https://picsum.photos/400/600?random=15",
+		"cargo": "Especialista em SEO e Conteúdo",
+		"skills_principais": ["SEO Técnico", "Estratégia de Conteúdo", "Ahrefs"],
+		"detalhes": {
+			"pessoal_academico": {
+				"email": "felipe.gomes@mkt.com",
+				"telefone": "(17) 95432-1098",
+				"data_nascimento": "1994-05-13",
+				"formacao": "Comunicação Social, FAAP"
+			},
+			"experiencias_habilidades": {
+				"experiencia": "5 anos otimizando websites para motores de busca e aumentando o tráfego orgânico em mais de 300%.",
+				"habilidades_tecnicas": [
+					"Google Analytics 4",
+					"Search Console",
+					"HTML/CSS Básico",
+					"Link Building"
+				],
+				"ferramentas": ["Semrush", "Google Sheets", "Screaming Frog"]
+			},
+			"soft_skills_hobbies": {
+				"soft_skills": [
+					"Criatividade",
+					"Visão de Negócio",
+					"Comunicação Escrita"
+				],
+				"hobbies": ["Escrita de contos", "Cinema", "Colecionar vinis"]
+			}
+		}
+	},
+	{
+		"id": 16,
+		"nome": "Marina Vieira",
+		"foto": "https://picsum.photos/400/600?random=16",
+		"cargo": "Desenvolvedora Fullstack Pleno",
+		"skills_principais": ["React", "Express.js", "MongoDB"],
+		"detalhes": {
+			"pessoal_academico": {
+				"email": "marina.vieira@full.com",
+				"telefone": "(18) 94321-0987",
+				"data_nascimento": "1992-09-08",
+				"formacao": "Ciência da Computação, UFRJ"
+			},
+			"experiencias_habilidades": {
+				"experiencia": "6 anos de desenvolvimento ponta a ponta de aplicações web, desde a API até a interface.",
+				"habilidades_tecnicas": [
+					"GraphQL",
+					"Testes de Integração",
+					"Docker Compose",
+					"CI/CD"
+				],
+				"ferramentas": ["WebStorm", "Postman", "Bitbucket", "Netlify"]
+			},
+			"soft_skills_hobbies": {
+				"soft_skills": [
+					"Versatilidade",
+					"Solução de Problemas",
+					"Gestão de Tempo"
+				],
+				"hobbies": ["Escultura", "Caminhadas na praia", "Estudar idiomas"]
+			}
+		}
+	},
+	{
+		"id": 17,
+		"nome": "Carlos Henrique",
+		"foto": "https://picsum.photos/400/600?random=17",
+		"cargo": "Analista de BI/Data Viz",
+		"skills_principais": ["Power BI", "Tableau", "DAX"],
+		"detalhes": {
+			"pessoal_academico": {
+				"email": "carlos.henrique@bi.com",
+				"telefone": "(19) 93210-9876",
+				"data_nascimento": "1987-03-03",
+				"formacao": "Pós-graduação em Data Science, Insper"
+			},
+			"experiencias_habilidades": {
+				"experiencia": "10 anos transformando dados brutos em dashboards e insights acionáveis para o C-level.",
+				"habilidades_tecnicas": [
+					"SQL Avançado",
+					"ETL",
+					"Python Básico",
+					"Storytelling com Dados"
+				],
+				"ferramentas": ["Power BI Desktop", "Azure Synapse", "Excel"]
+			},
+			"soft_skills_hobbies": {
+				"soft_skills": [
+					"Comunicação Assertiva",
+					"Foco no Detalhe",
+					"Visão de Negócio"
+				],
+				"hobbies": ["Pesca esportiva", "Golfe", "Colecionar moedas"]
+			}
+		}
+	},
+	{
+		"id": 18,
+		"nome": "Beatriz Novaes",
+		"foto": "https://picsum.photos/400/600?random=18",
+		"cargo": "Especialista em RPA",
+		"skills_principais": ["UiPath", "Automação", "Process Mining"],
+		"detalhes": {
+			"pessoal_academico": {
+				"email": "beatriz.novaes@rpa.com",
+				"telefone": "(21) 92109-8765",
+				"data_nascimento": "1990-11-20",
+				"formacao": "Sistemas de Informação, PUC-RJ"
+			},
+			"experiencias_habilidades": {
+				"experiencia": "6 anos implementando robôs de automação de processos em áreas financeiras e de RH.",
+				"habilidades_tecnicas": [
+					"VBA",
+					"Python Básico",
+					"SQL Server",
+					"Monitoramento de Bots"
+				],
+				"ferramentas": ["UiPath Studio", "Blue Prism", "Kofax"]
+			},
+			"soft_skills_hobbies": {
+				"soft_skills": ["Análise de Processo", "Organização", "Eficiência"],
+				"hobbies": ["Artesanato", "Voluntariado em abrigos", "Caminhada"]
+			}
+		}
+	},
+	{
+		"id": 19,
+		"nome": "Diogo Nogueira",
+		"foto": "https://picsum.photos/400/600?random=19",
+		"cargo": "Gerente de Projetos Ágeis",
+		"skills_principais": ["Scrum Master", "Kanban", "Liderança de Equipes"],
+		"detalhes": {
+			"pessoal_academico": {
+				"email": "diogo.nogueira@agile.com",
+				"telefone": "(22) 91098-7654",
+				"data_nascimento": "1985-06-12",
+				"formacao": "Certificação PMP e CSM"
+			},
+			"experiencias_habilidades": {
+				"experiencia": "12 anos gerenciando projetos complexos de desenvolvimento de software, com foco em entrega contínua.",
+				"habilidades_tecnicas": [
+					"Gestão de Stakeholders",
+					"Métricas Ágeis",
+					"Risk Management",
+					"SAFe"
+				],
+				"ferramentas": ["Jira", "Trello", "Asana", "MS Project"]
+			},
+			"soft_skills_hobbies": {
+				"soft_skills": [
+					"Comunicação Assertiva",
+					"Motivação de Equipe",
+					"Resolução de Conflitos"
+				],
+				"hobbies": [
+					"Fotografia de rua",
+					"Cozinhar para amigos",
+					"Tocar guitarra"
+				]
+			}
+		}
+	},
+	{
+		"id": 20,
+		"nome": "Helena Viana",
+		"foto": "https://picsum.photos/400/600?random=20",
+		"cargo": "Desenvolvedora Java Sênior",
+		"skills_principais": ["Java 17", "Spring Boot", "Microsserviços"],
+		"detalhes": {
+			"pessoal_academico": {
+				"email": "helena.viana@java.com",
+				"telefone": "(24) 90987-6543",
+				"data_nascimento": "1989-02-01",
+				"formacao": "Engenharia de Software, UNICAMP"
+			},
+			"experiencias_habilidades": {
+				"experiencia": "10 anos de experiência construindo sistemas escaláveis e de alta performance no mercado financeiro.",
+				"habilidades_tecnicas": [
+					"Hibernate/JPA",
+					"Testes Unitários (JUnit/Mockito)",
+					"Cloud GCP",
+					"APIs RESTful"
+				],
+				"ferramentas": ["IntelliJ IDEA", "Maven", "Jenkins", "SonarQube"]
+			},
+			"soft_skills_hobbies": {
+				"soft_skills": ["Excelência Técnica", "Mentor", "Trabalho em Equipe"],
+				"hobbies": ["Jardinagem", "Viagens internacionais", "Pilates"]
+			}
+		}
+	},
+	{
+		"id": 21,
+		"nome": "Ivan Souza",
+		"foto": "https://picsum.photos/400/600?random=21",
+		"cargo": "Analista de Marketing Digital",
+		"skills_principais": ["Performance Mídia", "Google Ads", "Facebook Ads"],
+		"detalhes": {
+			"pessoal_academico": {
+				"email": "ivan.souza@marketing.com",
+				"telefone": "(27) 98765-4320",
+				"data_nascimento": "1995-07-20",
+				"formacao": "Comunicação e Marketing, Anhembi Morumbi"
+			},
+			"experiencias_habilidades": {
+				"experiencia": "4 anos gerenciando campanhas de alta performance com foco em ROI e aquisição de leads.",
+				"habilidades_tecnicas": [
+					"Google Analytics",
+					"Looker Studio",
+					"SEO Básico",
+					"Remarketing"
+				],
+				"ferramentas": ["RD Station", "Google Tag Manager", "Excel"]
+			},
+			"soft_skills_hobbies": {
+				"soft_skills": ["Análise de Dados", "Criatividade", "Visão de Funil"],
+				"hobbies": ["Trekking", "Cursos de culinária", "Investimentos"]
+			}
+		}
+	},
+	{
+		"id": 22,
+		"nome": "Juliana Santos",
+		"foto": "https://picsum.photos/400/600?random=22",
+		"cargo": "Desenvolvedora Mobile (iOS)",
+		"skills_principais": ["Swift", "UIKit", "Xcode"],
+		"detalhes": {
+			"pessoal_academico": {
+				"email": "juliana.santos@ios.com",
+				"telefone": "(31) 99876-5431",
+				"data_nascimento": "1994-09-12",
+				"formacao": "Ciência da Computação, PUC-MG"
+			},
+			"experiencias_habilidades": {
+				"experiencia": "5 anos desenvolvendo aplicativos nativos para iOS, com foco em performance e UI/UX nativo.",
+				"habilidades_tecnicas": [
+					"SwiftUI",
+					"Core Data",
+					"Testes Unitários",
+					"Integração de APIs"
+				],
+				"ferramentas": ["Xcode", "GitLab", "Figma", "TestFlight"]
+			},
+			"soft_skills_hobbies": {
+				"soft_skills": [
+					"Atenção aos Detalhes",
+					"Foco no Usuário",
+					"Resolução de Problemas"
+				],
+				"hobbies": [
+					"Costura",
+					"Assistir filmes de arte",
+					"Caminhadas na montanha"
+				]
+			}
+		}
+	},
+	{
+		"id": 23,
+		"nome": "Kaique Rocha",
+		"foto": "https://picsum.photos/400/600?random=23",
+		"cargo": "Especialista em SAP ABAP",
+		"skills_principais": ["ABAP OO", "SAP Fiori", "OData"],
+		"detalhes": {
+			"pessoal_academico": {
+				"email": "kaique.rocha@sap.com",
+				"telefone": "(34) 97654-3210",
+				"data_nascimento": "1981-05-30",
+				"formacao": "Sistemas de Informação, UFU"
+			},
+			"experiencias_habilidades": {
+				"experiencia": "18 anos desenvolvendo e customizando programas ABAP para diversos módulos SAP.",
+				"habilidades_tecnicas": [
+					"BADI/User-Exits",
+					"IDocs",
+					"Web Dynpro",
+					"S/4HANA"
+				],
+				"ferramentas": ["SAP GUI", "Eclipse", "Solution Manager"]
+			},
+			"soft_skills_hobbies": {
+				"soft_skills": [
+					"Metodologia",
+					"Rigor Técnico",
+					"Comunicação com Consultores Funcionais"
+				],
+				"hobbies": ["Pesca", "Filmes clássicos", "Viagens"]
+			}
+		}
+	},
+	{
+		"id": 24,
+		"nome": "Luana Gomes",
+		"foto": "https://picsum.photos/400/600?random=24",
+		"cargo": "Scrum Master",
+		"skills_principais": [
+			"Facilitação",
+			"Métricas Ágeis",
+			"Gestão de Impedimentos"
+		],
+		"detalhes": {
+			"pessoal_academico": {
+				"email": "luana.gomes@agile.com",
+				"telefone": "(41) 96543-2109",
+				"data_nascimento": "1990-04-10",
+				"formacao": "Pós-graduação em Gestão de Projetos, UTFPR"
+			},
+			"experiencias_habilidades": {
+				"experiencia": "8 anos atuando como Scrum Master em grandes projetos de transformação digital.",
+				"habilidades_tecnicas": ["Lean", "Kanban", "Planning Poker", "Miro"],
+				"ferramentas": ["Jira", "Azure DevOps", "MS Teams"]
+			},
+			"soft_skills_hobbies": {
+				"soft_skills": [
+					"Servant Leadership",
+					"Comunicação Interpessoal",
+					"Desenvolvimento de Equipes"
+				],
+				"hobbies": ["Yoga", "Escalada", "Leitura sobre neurociência"]
+			}
+		}
+	},
+	{
+		"id": 25,
+		"nome": "Marcelo Nogueira",
+		"foto": "https://picsum.photos/400/600?random=25",
+		"cargo": "Desenvolvedor .NET Pleno",
+		"skills_principais": [".NET Core", "C#", "Entity Framework"],
+		"detalhes": {
+			"pessoal_academico": {
+				"email": "marcelo.nogueira@dotnet.com",
+				"telefone": "(47) 95432-1098",
+				"data_nascimento": "1993-01-25",
+				"formacao": "Análise e Desenvolvimento de Sistemas, Univali"
+			},
+			"experiencias_habilidades": {
+				"experiencia": "5 anos desenvolvendo APIs RESTful e aplicações backend robustas.",
+				"habilidades_tecnicas": [
+					"Azure Functions",
+					"SQL Server",
+					"Microsserviços",
+					"Clean Architecture"
+				],
+				"ferramentas": ["Visual Studio", "Azure DevOps", "Postman"]
+			},
+			"soft_skills_hobbies": {
+				"soft_skills": [
+					"Orientação a Detalhes",
+					"Qualidade de Código",
+					"Autonomia"
+				],
+				"hobbies": ["Futebol", "Jogos de estratégia", "Caminhada na natureza"]
+			}
+		}
+	},
+	{
+		"id": 26,
+		"nome": "Nathalia Rangel",
+		"foto": "https://picsum.photos/400/600?random=26",
+		"cargo": "Especialista em Redes (Cisco)",
+		"skills_principais": ["CCNP", "Troubleshooting", "Segurança de Redes"],
+		"detalhes": {
+			"pessoal_academico": {
+				"email": "nathalia.rangel@network.com",
+				"telefone": "(51) 94321-0987",
+				"data_nascimento": "1985-11-17",
+				"formacao": "Engenharia de Telecomunicações, UFRGS"
+			},
+			"experiencias_habilidades": {
+				"experiencia": "12 anos projetando e mantendo redes WAN/LAN de alta disponibilidade e segurança.",
+				"habilidades_tecnicas": [
+					"BGP/OSPF",
+					"Load Balancing",
+					"Firewalling (Palo Alto)",
+					"SDN"
+				],
+				"ferramentas": ["Wireshark", "Cisco CLI", "SolarWinds"]
+			},
+			"soft_skills_hobbies": {
+				"soft_skills": [
+					"Rigoroso",
+					"Planejamento Estratégico",
+					"Comunicação Técnica"
+				],
+				"hobbies": ["Escrita de poesia", "Fotografia de natureza", "Ciclismo"]
+			}
+		}
+	},
+	{
+		"id": 27,
+		"nome": "Otávio Pereira",
+		"foto": "https://picsum.photos/400/600?random=27",
+		"cargo": "Product Owner",
+		"skills_principais": [
+			"Priorização de Backlog",
+			"Gestão de Stakeholders",
+			"User Stories"
+		],
+		"detalhes": {
+			"pessoal_academico": {
+				"email": "otavio.pereira@product.com",
+				"telefone": "(62) 93210-9876",
+				"data_nascimento": "1989-08-05",
+				"formacao": "MBA em Gestão de Produtos, USP"
+			},
+			"experiencias_habilidades": {
+				"experiencia": "6 anos maximizando o valor de produtos digitais no setor financeiro.",
+				"habilidades_tecnicas": [
+					"Análise de Dados (SQL)",
+					"Wireframing",
+					"Metodologias Ágeis",
+					"KPIs"
+				],
+				"ferramentas": ["Productboard", "Jira", "Amplitude", "Miro"]
+			},
+			"soft_skills_hobbies": {
+				"soft_skills": [
+					"Visão de Produto",
+					"Comunicação Clara",
+					"Foco no Valor"
+				],
+				"hobbies": ["Gastronomia", "Tocar violão", "Viagens culturais"]
+			}
+		}
+	},
+	{
+		"id": 28,
+		"nome": "Priscila Mendes",
+		"foto": "https://picsum.photos/400/600?random=28",
+		"cargo": "Analista de Data Quality",
+		"skills_principais": ["Governança de Dados", "SQL", "Monitoramento"],
+		"detalhes": {
+			"pessoal_academico": {
+				"email": "priscila.mendes@data.com",
+				"telefone": "(65) 92109-8765",
+				"data_nascimento": "1992-04-14",
+				"formacao": "Sistemas de Informação, UnB"
+			},
+			"experiencias_habilidades": {
+				"experiencia": "4 anos garantindo a qualidade e integridade dos dados para relatórios e modelos de ML.",
+				"habilidades_tecnicas": [
+					"Data Profiling",
+					"Ferramentas ETL",
+					"Regras de Qualidade",
+					"Python Básico"
+				],
+				"ferramentas": ["Informatica DQ", "Talend", "DBeaver"]
+			},
+			"soft_skills_hobbies": {
+				"soft_skills": [
+					"Organização",
+					"Atenção a Padrões",
+					"Habilidade de Documentação"
+				],
+				"hobbies": ["Maratona de leitura", "Crochê", "Caminhar"]
+			}
+		}
+	},
+	{
+		"id": 29,
+		"nome": "Quênia Silveira",
+		"foto": "https://picsum.photos/400/600?random=29",
+		"cargo": "Desenvolvedora de Games (Unity)",
+		"skills_principais": ["Unity 3D", "C#", "Design de Jogos"],
+		"detalhes": {
+			"pessoal_academico": {
+				"email": "quenia.silveira@games.com",
+				"telefone": "(67) 91098-7654",
+				"data_nascimento": "1998-03-08",
+				"formacao": "Design de Games, Anhembi Morumbi"
+			},
+			"experiencias_habilidades": {
+				"experiencia": "3 anos desenvolvendo e publicando jogos mobile e VR.",
+				"habilidades_tecnicas": [
+					"Otimização de Performance",
+					"Shaders",
+					"Multiplayer Networking Básico",
+					"Git"
+				],
+				"ferramentas": ["Unity Editor", "Blender", "Visual Studio"]
+			},
+			"soft_skills_hobbies": {
+				"soft_skills": [
+					"Criatividade",
+					"Paixão por Jogos",
+					"Trabalho em Equipe"
+				],
+				"hobbies": [
+					"Jogar e streamar",
+					"Desenho de personagens",
+					"Escrita de roteiros"
+				]
+			}
+		}
+	},
+	{
+		"id": 30,
+		"nome": "Rafael Torres",
+		"foto": "https://picsum.photos/400/600?random=30",
+		"cargo": "Arquiteto de Soluções",
+		"skills_principais": [
+			"Microservices",
+			"Cloud Native",
+			"Domain Driven Design"
+		],
+		"detalhes": {
+			"pessoal_academico": {
+				"email": "rafael.torres@architecture.com",
+				"telefone": "(68) 90987-6543",
+				"data_nascimento": "1982-10-10",
+				"formacao": "Mestrado em Arquitetura de Software, USP"
+			},
+			"experiencias_habilidades": {
+				"experiencia": "15 anos desenhando e liderando a implementação de grandes sistemas empresariais escaláveis.",
+				"habilidades_tecnicas": [
+					"AWS/Azure/GCP",
+					"Event Sourcing",
+					"NoSQL Databases",
+					"Segurança"
+				],
+				"ferramentas": ["Draw.io", "Visual Studio Code", "Confluence"]
+			},
+			"soft_skills_hobbies": {
+				"soft_skills": [
+					"Visão de Longo Prazo",
+					"Negociação Técnica",
+					"Mentoria"
+				],
+				"hobbies": ["Escalada", "Filosofia", "Música clássica"]
+			}
+		}
+	},
+	{
+		"id": 31,
+		"nome": "Sabrina Alves",
+		"foto": "https://picsum.photos/400/600?random=31",
+		"cargo": "Desenvolvedora Frontend Sênior",
+		"skills_principais": ["Vue.js", "TypeScript", "Performance Web"],
+		"detalhes": {
+			"pessoal_academico": {
+				"email": "sabrina.alves@web.com",
+				"telefone": "(71) 98765-4320",
+				"data_nascimento": "1991-04-05",
+				"formacao": "Sistemas de Informação, UFBA"
+			},
+			"experiencias_habilidades": {
+				"experiencia": "8 anos construindo interfaces complexas com foco em reusabilidade e testes.",
+				"habilidades_tecnicas": [
+					"Nuxt.js",
+					"Vuex/Pinia",
+					"Testes E2E (Playwright)",
+					"WebPack/Vite"
+				],
+				"ferramentas": ["VS Code", "Jest", "Storybook", "Figma"]
+			},
+			"soft_skills_hobbies": {
+				"soft_skills": ["Liderança Técnica", "Colaboração", "Otimização"],
+				"hobbies": ["Viagens", "Fotografia", "Cozinhar doces"]
+			}
+		}
+	},
+	{
+		"id": 32,
+		"nome": "Tadeu Oliveira",
+		"foto": "https://picsum.photos/400/600?random=32",
+		"cargo": "Engenheiro de Machine Learning",
+		"skills_principais": ["Python", "TensorFlow", "Deployment de Modelos"],
+		"detalhes": {
+			"pessoal_academico": {
+				"email": "tadeu.oliveira@ml.com",
+				"telefone": "(75) 99876-5431",
+				"data_nascimento": "1990-12-01",
+				"formacao": "Mestrado em Engenharia Elétrica (IA), USP"
+			},
+			"experiencias_habilidades": {
+				"experiencia": "5 anos focando na produção e manutenção de modelos de Machine Learning em larga escala.",
+				"habilidades_tecnicas": [
+					"Kubeflow",
+					"Docker",
+					"GCP Vertex AI",
+					"Experiment Tracking"
+				],
+				"ferramentas": ["Jupyter", "Airflow", "MLflow", "Git"]
+			},
+			"soft_skills_hobbies": {
+				"soft_skills": [
+					"Resolução Analítica",
+					"Comunicação Interdisciplinar",
+					"Inovação"
+				],
+				"hobbies": [
+					"Jogos de Tabuleiro",
+					"Leitura de ficção científica",
+					"Corrida"
+				]
+			}
+		}
+	},
+	{
+		"id": 33,
+		"nome": "Úrsula Xavier",
+		"foto": "https://picsum.photos/400/600?random=33",
+		"cargo": "Analista de Sistemas (Foco em CRM)",
+		"skills_principais": [
+			"Salesforce Admin",
+			"Análise de Requisitos",
+			"Processos de Negócio"
+		],
+		"detalhes": {
+			"pessoal_academico": {
+				"email": "ursula.xavier@crm.com",
+				"telefone": "(77) 97654-3210",
+				"data_nascimento": "1984-06-19",
+				"formacao": "Análise de Sistemas, UniRio"
+			},
+			"experiencias_habilidades": {
+				"experiencia": "15 anos implementando e customizando soluções CRM para otimizar o ciclo de vendas e atendimento.",
+				"habilidades_tecnicas": [
+					"Apex Básico",
+					"Sales Cloud",
+					"Service Cloud",
+					"Jira"
+				],
+				"ferramentas": ["Salesforce Workbench", "Lucidchart", "MS Visio"]
+			},
+			"soft_skills_hobbies": {
+				"soft_skills": [
+					"Visão Holística",
+					"Empatia com o Usuário",
+					"Relação com Cliente"
+				],
+				"hobbies": ["Yoga", "Escrita", "Cursos de idiomas"]
+			}
+		}
+	},
+	{
+		"id": 34,
+		"nome": "Vitor Zambrano",
+		"foto": "https://picsum.photos/400/600?random=34",
+		"cargo": "Engenheiro de Software (Go/Python)",
+		"skills_principais": ["GoLang", "Python", "APIs de Alta Performance"],
+		"detalhes": {
+			"pessoal_academico": {
+				"email": "vitor.zambrano@backend.com",
+				"telefone": "(79) 96543-2109",
+				"data_nascimento": "1994-03-29",
+				"formacao": "Engenharia da Computação, IME"
+			},
+			"experiencias_habilidades": {
+				"experiencia": "5 anos construindo sistemas backend de baixa latência e alto volume de tráfego.",
+				"habilidades_tecnicas": ["gRPC", "Kafka", "PostgreSQL", "Docker"],
+				"ferramentas": ["VS Code", "Profiler Tools", "Grafana", "GitLab"]
+			},
+			"soft_skills_hobbies": {
+				"soft_skills": [
+					"Rigor Técnico",
+					"Otimização de Código",
+					"Aprendizado Contínuo"
+				],
+				"hobbies": ["Montanhismo", "Jogos de estratégia", "Música rock"]
+			}
+		}
+	},
+	{
+		"id": 35,
+		"nome": "Wanda Rocha",
+		"foto": "https://picsum.photos/400/600?random=35",
+		"cargo": "Analista de Segurança Ofensiva (Red Team)",
+		"skills_principais": ["Pentest", "Exploitation", "Engenharia Social"],
+		"detalhes": {
+			"pessoal_academico": {
+				"email": "wanda.rocha@security.com",
+				"telefone": "(81) 95432-1098",
+				"data_nascimento": "1997-10-02",
+				"formacao": "Tecnólogo em Segurança da Informação, FIAP"
+			},
+			"experiencias_habilidades": {
+				"experiencia": "3 anos atuando em testes de intrusão e simulações de ataques avançados.",
+				"habilidades_tecnicas": [
+					"Kali Linux",
+					"Metasploit",
+					"Reverse Engineering Básico",
+					"Scripting em Python"
+				],
+				"ferramentas": ["Burp Suite", "Nmap", "Cobalt Strike"]
+			},
+			"soft_skills_hobbies": {
+				"soft_skills": ["Inovação", "Pensamento Crítico", "Confiabilidade"],
+				"hobbies": ["Boxe", "Filmes de ação", "Estudar história militar"]
+			}
+		}
+	},
+	{
+		"id": 36,
+		"nome": "Xavier Dantas",
+		"foto": "https://picsum.photos/400/600?random=36",
+		"cargo": "Desenvolvedor Backend (PHP/Laravel)",
+		"skills_principais": ["PHP 8", "Laravel", "MySQL"],
+		"detalhes": {
+			"pessoal_academico": {
+				"email": "xavier.dantas@php.com",
+				"telefone": "(82) 94321-0987",
+				"data_nascimento": "1988-05-18",
+				"formacao": "Sistemas de Informação, UFAL"
+			},
+			"experiencias_habilidades": {
+				"experiencia": "10 anos desenvolvendo aplicações web robustas e APIs RESTful usando o ecossistema PHP.",
+				"habilidades_tecnicas": [
+					"TDD (PHPUnit)",
+					"Redis",
+					"Docker",
+					"AWS S3/RDS"
+				],
+				"ferramentas": ["PHPStorm", "Artisan", "GitHub", "Jira"]
+			},
+			"soft_skills_hobbies": {
+				"soft_skills": [
+					"Profissionalismo",
+					"Entrega Consistente",
+					"Orientação a Prazos"
+				],
+				"hobbies": ["Ciclismo", "Jogos de RPG de mesa", "Podcasts"]
+			}
+		}
+	},
+	{
+		"id": 37,
+		"nome": "Yara Bittencourt",
+		"foto": "https://picsum.photos/400/600?random=37",
+		"cargo": "Analista de Mídia Programática",
+		"skills_principais": [
+			"DSP/SSP",
+			"Análise de Dados",
+			"Otimização de Campanhas"
+		],
+		"detalhes": {
+			"pessoal_academico": {
+				"email": "yara.bittencourt@media.com",
+				"telefone": "(83) 93210-9876",
+				"data_nascimento": "1995-11-23",
+				"formacao": "Comunicação Social com Foco em Mídia, UFRJ"
+			},
+			"experiencias_habilidades": {
+				"experiencia": "4 anos gerenciando e otimizando campanhas programáticas de alto investimento.",
+				"habilidades_tecnicas": [
+					"Google Marketing Platform",
+					"Analytics",
+					"HTML5 Básico",
+					"AdOps"
+				],
+				"ferramentas": ["DV360", "The Trade Desk", "Excel"]
+			},
+			"soft_skills_hobbies": {
+				"soft_skills": [
+					"Visão Estratégica",
+					"Foco em ROI",
+					"Pensamento Rápido"
+				],
+				"hobbies": ["Natação", "Leitura de artigos de tecnologia", "Viagens"]
+			}
+		}
+	},
+	{
+		"id": 38,
+		"nome": "Zeca Lourenço",
+		"foto": "https://picsum.photos/400/600?random=38",
+		"cargo": "Desenvolvedor Fullstack (Ruby on Rails)",
+		"skills_principais": ["Ruby on Rails", "JavaScript", "PostgreSQL"],
+		"detalhes": {
+			"pessoal_academico": {
+				"email": "zeca.lourenco@ror.com",
+				"telefone": "(84) 92109-8765",
+				"data_nascimento": "1992-07-10",
+				"formacao": "Ciência da Computação, UFRN"
+			},
+			"experiencias_habilidades": {
+				"experiencia": "6 anos desenvolvendo e mantendo aplicações web completas, do banco de dados ao frontend.",
+				"habilidades_tecnicas": [
+					"TDD (RSpec)",
+					"React Básico",
+					"AWS Básico",
+					"DevOps Básico"
+				],
+				"ferramentas": ["VS Code", "Heroku", "Sidekiq", "GitHub"]
+			},
+			"soft_skills_hobbies": {
+				"soft_skills": ["Versatilidade", "Praticidade", "Foco em Entrega"],
+				"hobbies": ["Tocar baixo", "Culinária", "Caminhadas"]
+			}
+		}
+	},
+	{
+		"id": 39,
+		"nome": "Alice Mendonça",
+		"foto": "https://picsum.photos/400/600?random=39",
+		"cargo": "Especialista em Cloud (GCP)",
+		"skills_principais": [
+			"GCP Compute/Storage",
+			"Kubernetes Engine",
+			"Cloud Build"
+		],
+		"detalhes": {
+			"pessoal_academico": {
+				"email": "alice.mendonca@gcp.com",
+				"telefone": "(85) 91098-7654",
+				"data_nascimento": "1991-03-01",
+				"formacao": "Engenharia de Software, UECE"
+			},
+			"experiencias_habilidades": {
+				"experiencia": "7 anos projetando e migrando infraestruturas para o Google Cloud Platform.",
+				"habilidades_tecnicas": [
+					"Terraform",
+					"Cloud Functions",
+					"Stackdriver/Monitoring",
+					"Python Scripting"
+				],
+				"ferramentas": ["gcloud CLI", "VS Code", "GitLab CI"]
+			},
+			"soft_skills_hobbies": {
+				"soft_skills": [
+					"Otimização de Custos",
+					"Iniciativa",
+					"Resolução de Problemas Complexos"
+				],
+				"hobbies": ["Fotografia de paisagens", "Leitura", "Correr"]
+			}
+		}
+	},
+	{
+		"id": 40,
+		"nome": "Breno Ramos",
+		"foto": "https://picsum.photos/400/600?random=40",
+		"cargo": "Desenvolvedor Mobile (Android Nativo)",
+		"skills_principais": ["Kotlin", "Android SDK", "Jetpack Compose"],
+		"detalhes": {
+			"pessoal_academico": {
+				"email": "breno.ramos@android.com",
+				"telefone": "(86) 90987-6543",
+				"data_nascimento": "1996-08-20",
+				"formacao": "Ciência da Computação, UFPE"
+			},
+			"experiencias_habilidades": {
+				"experiencia": "4 anos desenvolvendo e mantendo aplicativos nativos de alta qualidade para Android.",
+				"habilidades_tecnicas": [
+					"Coroutines",
+					"Dagger/Hilt",
+					"Testes Unitários/UI",
+					"APIs REST"
+				],
+				"ferramentas": ["Android Studio", "Gradle", "Firebase", "Git"]
+			},
+			"soft_skills_hobbies": {
+				"soft_skills": [
+					"Foco na Performance",
+					"Inovação Técnica",
+					"Colaboração"
+				],
+				"hobbies": ["Esportes", "Desenhar", "Programação Open Source"]
+			}
+		}
+	},
+	{
+		"id": 41,
+		"nome": "Carla Pires",
+		"foto": "https://picsum.photos/400/600?random=41",
+		"cargo": "Analista de BI/Estatística",
+		"skills_principais": ["R", "Modelagem Estatística", "Data Mining"],
+		"detalhes": {
+			"pessoal_academico": {
+				"email": "carla.pires@stats.com",
+				"telefone": "(87) 98765-4320",
+				"data_nascimento": "1983-04-12",
+				"formacao": "Doutorado em Estatística, UFRJ"
+			},
+			"experiencias_habilidades": {
+				"experiencia": "15 anos aplicando métodos estatísticos avançados para resolver problemas de negócios.",
+				"habilidades_tecnicas": [
+					"Python",
+					"SQL",
+					"Visualização (ggplot2)",
+					"Machine Learning Básico"
+				],
+				"ferramentas": ["RStudio", "Anaconda", "Git"]
+			},
+			"soft_skills_hobbies": {
+				"soft_skills": [
+					"Raciocínio Lógico",
+					"Comunicação de Resultados Complexos",
+					"Mentoria"
+				],
+				"hobbies": ["Aulas de dança", "Leitura de história", "Viagens"]
+			}
+		}
+	},
+	{
+		"id": 42,
+		"nome": "Daniel Freire",
+		"foto": "https://picsum.photos/400/600?random=42",
+		"cargo": "Engenheiro de Dados Sênior",
+		"skills_principais": ["Spark", "Scala/Python", "Data Warehousing"],
+		"detalhes": {
+			"pessoal_academico": {
+				"email": "daniel.freire@data.com",
+				"telefone": "(88) 99876-5431",
+				"data_nascimento": "1987-09-03",
+				"formacao": "Engenharia da Computação, UNICAMP"
+			},
+			"experiencias_habilidades": {
+				"experiencia": "10 anos construindo e otimizando plataformas de Big Data e pipelines ETL/ELT.",
+				"habilidades_tecnicas": [
+					"AWS Glue/EMR",
+					"Kafka",
+					"NoSQL (Cassandra)",
+					"Data Governance"
+				],
+				"ferramentas": ["Databricks", "Airflow", "Shell Scripting", "Git"]
+			},
+			"soft_skills_hobbies": {
+				"soft_skills": [
+					"Liderança Técnica",
+					"Otimização de Performance",
+					"Visão de Arquitetura"
+				],
+				"hobbies": ["Filmes de ficção científica", "Ciclismo", "Investimentos"]
+			}
+		}
+	},
+	{
+		"id": 43,
+		"nome": "Estela Guedes",
+		"foto": "https://picsum.photos/400/600?random=43",
+		"cargo": "Designer de Interação (IxD)",
+		"skills_principais": [
+			"Arquitetura de Informação",
+			"Testes de Usabilidade",
+			"Prototipagem"
+		],
+		"detalhes": {
+			"pessoal_academico": {
+				"email": "estela.guedes@ux.com",
+				"telefone": "(91) 97654-3210",
+				"data_nascimento": "1994-11-20",
+				"formacao": "Design de Produto, UFMG"
+			},
+			"experiencias_habilidades": {
+				"experiencia": "5 anos focada na jornada do usuário e na criação de fluxos complexos em produtos SaaS.",
+				"habilidades_tecnicas": [
+					"Figma",
+					"Design Sprint",
+					"Miro",
+					"Pesquisa Quantitativa"
+				],
+				"ferramentas": ["Sketch", "UserZoom", "Hotjar"]
+			},
+			"soft_skills_hobbies": {
+				"soft_skills": [
+					"Empatia",
+					"Visão Holística",
+					"Colaboração Interdisciplinar"
+				],
+				"hobbies": ["Cerâmica", "Cozinhar", "Viagens"]
+			}
+		}
+	},
+	{
+		"id": 44,
+		"nome": "Fábio Mendes",
+		"foto": "https://picsum.photos/400/600?random=44",
+		"cargo": "Analista de Suporte de Nível 3",
+		"skills_principais": [
+			"Troubleshooting Avançado",
+			"Linux/Windows",
+			"Scripting (Bash/PowerShell)"
+		],
+		"detalhes": {
+			"pessoal_academico": {
+				"email": "fabio.mendes@support.com",
+				"telefone": "(92) 96543-2109",
+				"data_nascimento": "1986-07-28",
+				"formacao": "Tecnólogo em Redes de Computadores, Estácio"
+			},
+			"experiencias_habilidades": {
+				"experiencia": "12 anos resolvendo problemas técnicos complexos em ambientes de missão crítica.",
+				"habilidades_tecnicas": [
+					"ITIL",
+					"Monitoramento (Zabbix/Nagios)",
+					"Virtualização",
+					"Redes"
+				],
+				"ferramentas": ["ServiceNow", "Jira Service Desk", "TeamViewer"]
+			},
+			"soft_skills_hobbies": {
+				"soft_skills": [
+					"Calma Sob Pressão",
+					"Raciocínio Rápido",
+					"Comunicação Efetiva"
+				],
+				"hobbies": ["Jogos de tabuleiro", "Pesca", "Música eletrônica"]
+			}
+		}
+	},
+	{
+		"id": 45,
+		"nome": "Giovanna Lins",
+		"foto": "https://picsum.photos/400/600?random=45",
+		"cargo": "Desenvolvedora Salesforce (Desenvolvedora)",
+		"skills_principais": ["Apex", "Visualforce", "Lightning Web Components"],
+		"detalhes": {
+			"pessoal_academico": {
+				"email": "giovanna.lins@salesforce.com",
+				"telefone": "(93) 95432-1098",
+				"data_nascimento": "1993-02-09",
+				"formacao": "Ciência da Computação, PUC-SP"
+			},
+			"experiencias_habilidades": {
+				"experiencia": "6 anos desenvolvendo soluções personalizadas e integrações no ecossistema Salesforce.",
+				"habilidades_tecnicas": [
+					"SOQL",
+					"Triggers",
+					"Sales Cloud",
+					"Certificação Platform Developer I"
+				],
+				"ferramentas": ["VS Code", "Force.com IDE", "Postman"]
+			},
+			"soft_skills_hobbies": {
+				"soft_skills": [
+					"Foco em Solução",
+					"Organização",
+					"Comunicação com Consultores Funcionais"
+				],
+				"hobbies": ["Academia", "Viajar", "Assistir documentários"]
+			}
+		}
+	},
+	{
+		"id": 46,
+		"nome": "Hugo Rocha",
+		"foto": "https://picsum.photos/400/600?random=46",
+		"cargo": "Especialista em Cibersegurança (GRC)",
+		"skills_principais": ["LGPD/GDPR", "ISO 27001", "Gestão de Riscos"],
+		"detalhes": {
+			"pessoal_academico": {
+				"email": "hugo.rocha@grc.com",
+				"telefone": "(94) 94321-0987",
+				"data_nascimento": "1980-12-05",
+				"formacao": "MBA em Gestão de Segurança da Informação, FGV"
+			},
+			"experiencias_habilidades": {
+				"experiencia": "20 anos implementando e auditando programas de Governança, Risco e Compliance (GRC).",
+				"habilidades_tecnicas": [
+					"Auditoria",
+					"Políticas de Segurança",
+					"Frameworks (NIST)",
+					"Análise de Impacto"
+				],
+				"ferramentas": ["GRC Tools", "Excel", "MS Visio"]
+			},
+			"soft_skills_hobbies": {
+				"soft_skills": ["Integridade", "Visão Estratégica", "Negociação"],
+				"hobbies": ["Leitura sobre finanças", "Ciclismo", "Golfe"]
+			}
+		}
+	},
+	{
+		"id": 47,
+		"nome": "Ingrid Matos",
+		"foto": "https://picsum.photos/400/600?random=47",
+		"cargo": "Desenvolvedora Fullstack (Python/Django)",
+		"skills_principais": ["Python", "Django", "PostgreSQL"],
+		"detalhes": {
+			"pessoal_academico": {
+				"email": "ingrid.matos@django.com",
+				"telefone": "(95) 93210-9876",
+				"data_nascimento": "1994-08-16",
+				"formacao": "Ciência da Computação, UFSC"
+			},
+			"experiencias_habilidades": {
+				"experiencia": "5 anos construindo aplicações web complexas utilizando o framework Django.",
+				"habilidades_tecnicas": [
+					"Django Rest Framework",
+					"Celery",
+					"HTML/CSS/JS",
+					"Testes (Pytest)"
+				],
+				"ferramentas": ["PyCharm", "Docker", "AWS", "Git"]
+			},
+			"soft_skills_hobbies": {
+				"soft_skills": [
+					"Proatividade",
+					"Qualidade de Código",
+					"Foco em Testes"
+				],
+				"hobbies": ["Maratonas de séries", "Cozinhar", "Artesanato"]
+			}
+		}
+	},
+	{
+		"id": 48,
+		"nome": "Jonas Quintanilha",
+		"foto": "https://picsum.photos/400/600?random=48",
+		"cargo": "Analista de DevOps Júnior",
+		"skills_principais": ["Docker", "Linux Básico", "CI/CD"],
+		"detalhes": {
+			"pessoal_academico": {
+				"email": "jonas.quintanilha@devops.com",
+				"telefone": "(96) 92109-8765",
+				"data_nascimento": "1999-01-30",
+				"formacao": "Análise e Desenvolvimento de Sistemas, Descomplica"
+			},
+			"experiencias_habilidades": {
+				"experiencia": "1 ano e meio auxiliando na criação de pipelines e gerenciamento de containers.",
+				"habilidades_tecnicas": [
+					"Jenkins/GitLab CI Básico",
+					"Bash Scripting",
+					"Monitoramento Básico",
+					"AWS Básico"
+				],
+				"ferramentas": ["VS Code", "Docker Desktop", "Prometheus Básico"]
+			},
+			"soft_skills_hobbies": {
+				"soft_skills": [
+					"Aprendizado Rápido",
+					"Organização",
+					"Trabalho em Equipe"
+				],
+				"hobbies": ["Jogar online", "Leitura de fantasia", "Esportes"]
+			}
+		}
+	},
+	{
+		"id": 49,
+		"nome": "Katia Toledo",
+		"foto": "https://picsum.photos/400/600?random=49",
+		"cargo": "Product Marketing Manager (PMM)",
+		"skills_principais": [
+			"Go-to-Market (GTM)",
+			"Storytelling de Produto",
+			"Análise Competitiva"
+		],
+		"detalhes": {
+			"pessoal_academico": {
+				"email": "katia.toledo@pma.com",
+				"telefone": "(97) 91098-7654",
+				"data_nascimento": "1990-06-25",
+				"formacao": "Pós-graduação em Marketing Digital, ESPM"
+			},
+			"experiencias_habilidades": {
+				"experiencia": "7 anos definindo o posicionamento e lançando novos produtos B2B no mercado.",
+				"habilidades_tecnicas": [
+					"Customer Segmentation",
+					"Copywriting",
+					"SEO Básico",
+					"Análise de Métrica"
+				],
+				"ferramentas": ["Miro", "Intercom", "Google Analytics", "Salesforce"]
+			},
+			"soft_skills_hobbies": {
+				"soft_skills": [
+					"Comunicação Persuasiva",
+					"Criatividade",
+					"Visão de Negócio"
+				],
+				"hobbies": ["Yoga", "Escrita", "Fotografia"]
+			}
+		}
+	},
+	{
+		"id": 50,
+		"nome": "Lúcio Correia",
+		"foto": "https://picsum.photos/400/600?random=50",
+		"cargo": "Desenvolvedor Backend (C++/Embedded)",
+		"skills_principais": ["C++", "Sistemas Embarcados", "IoT"],
+		"detalhes": {
+			"pessoal_academico": {
+				"email": "lucio.correia@embedded.com",
+				"telefone": "(98) 90987-6543",
+				"data_nascimento": "1985-03-03",
+				"formacao": "Engenharia Eletrônica, ITA"
+			},
+			"experiencias_habilidades": {
+				"experiencia": "15 anos desenvolvendo firmware e software para dispositivos IoT e sistemas críticos.",
+				"habilidades_tecnicas": [
+					"Microcontroladores",
+					"Linux Embedded",
+					"RTOS",
+					"Otimização de Memória"
+				],
+				"ferramentas": ["VS Code", "PlatformIO", "Osciloscópio"]
+			},
+			"soft_skills_hobbies": {
+				"soft_skills": [
+					"Rigor",
+					"Resolução de Problemas em Hardware",
+					"Pensamento Sistêmico"
+				],
+				"hobbies": ["Montar drones", "Eletrônica", "Tocar bateria"]
+			}
+		}
+	},
+	{
+		"id": 51,
+		"nome": "Manoela Sales",
+		"foto": "https://picsum.photos/400/600?random=51",
+		"cargo": "Analista de Testes de Performance",
+		"skills_principais": ["JMeter", "LoadRunner", "Análise de Gargalos"],
+		"detalhes": {
+			"pessoal_academico": {
+				"email": "manoela.sales@performance.com",
+				"telefone": "(11) 98765-1111",
+				"data_nascimento": "1992-05-19",
+				"formacao": "Engenharia de Software, Mackenzie"
+			},
+			"experiencias_habilidades": {
+				"experiencia": "6 anos planejando e executando testes de carga e estresse em aplicações web e APIs.",
+				"habilidades_tecnicas": [
+					"Monitoramento (Dynatrace/New Relic)",
+					"Geração de Cenários",
+					"Postman",
+					"SQL"
+				],
+				"ferramentas": ["JMeter", "BlazeMeter", "Grafana"]
+			},
+			"soft_skills_hobbies": {
+				"soft_skills": [
+					"Precisão",
+					"Capacidade Analítica",
+					"Comunicação de Risco"
+				],
+				"hobbies": ["Pilates", "Cozinhar", "Leitura de suspense"]
+			}
+		}
+	},
+	{
+		"id": 52,
+		"nome": "Newton Santos",
+		"foto": "https://picsum.photos/400/600?random=52",
+		"cargo": "Desenvolvedor Java Júnior",
+		"skills_principais": ["Java", "Spring Framework", "SQL"],
+		"detalhes": {
+			"pessoal_academico": {
+				"email": "newton.santos@java.com",
+				"telefone": "(11) 99876-2222",
+				"data_nascimento": "1998-11-05",
+				"formacao": "Ciência da Computação, USP"
+			},
+			"experiencias_habilidades": {
+				"experiencia": "1 ano e meio desenvolvendo APIs em Spring Boot e participando de projetos de microsserviços.",
+				"habilidades_tecnicas": [
+					"Git",
+					"Maven",
+					"Junit Básico",
+					"Banco de Dados Relacionais"
+				],
+				"ferramentas": ["IntelliJ", "Postman", "H2 Database"]
+			},
+			"soft_skills_hobbies": {
+				"soft_skills": [
+					"Curiosidade",
+					"Disposição para Aprender",
+					"Disciplina"
+				],
+				"hobbies": [
+					"Jogos de videogame",
+					"Aprender sobre filosofia",
+					"Academia"
+				]
+			}
+		}
+	},
+	{
+		"id": 53,
+		"nome": "Olívia Pimenta",
+		"foto": "https://picsum.photos/400/600?random=53",
+		"cargo": "UX Writer Sênior",
+		"skills_principais": ["Microcopy", "Tom de Voz", "Acessibilidade"],
+		"detalhes": {
+			"pessoal_academico": {
+				"email": "olivia.pimenta@ux.com",
+				"telefone": "(11) 97654-3333",
+				"data_nascimento": "1989-07-28",
+				"formacao": "Jornalismo, PUC-SP"
+			},
+			"experiencias_habilidades": {
+				"experiencia": "8 anos criando textos claros, concisos e úteis para produtos digitais.",
+				"habilidades_tecnicas": [
+					"Pesquisa de Usuário",
+					"Design System",
+					"Figma Básico",
+					"SEO"
+				],
+				"ferramentas": ["Figma", "Google Docs", "Miro"]
+			},
+			"soft_skills_hobbies": {
+				"soft_skills": ["Clareza", "Empatia", "Comunicação Interdisciplinar"],
+				"hobbies": ["Escrita criativa", "Caminhada", "Estudar semiótica"]
+			}
+		}
+	},
+	{
+		"id": 54,
+		"nome": "Paulo Queiroz",
+		"foto": "https://picsum.photos/400/600?random=54",
+		"cargo": "Especialista em Cloud Security",
+		"skills_principais": [
+			"Cloud Security Posture Management (CSPM)",
+			"AWS Security",
+			"Compliance"
+		],
+		"detalhes": {
+			"pessoal_academico": {
+				"email": "paulo.queiroz@security.com",
+				"telefone": "(11) 96543-4444",
+				"data_nascimento": "1986-02-14",
+				"formacao": "Certificação AWS Certified Security – Specialty"
+			},
+			"experiencias_habilidades": {
+				"experiencia": "10 anos protegendo ambientes de nuvem, focando em automação e detecção de ameaças.",
+				"habilidades_tecnicas": [
+					"IAM",
+					"Security Hub",
+					"WAF",
+					"DevSecOps Básico"
+				],
+				"ferramentas": ["CloudTrail", "Splunk", "Terraform"]
+			},
+			"soft_skills_hobbies": {
+				"soft_skills": [
+					"Gestão de Risco",
+					"Pensamento Preditivo",
+					"Comunicação de Falhas"
+				],
+				"hobbies": [
+					"Ciclismo",
+					"Leitura de thrillers",
+					"Podcast sobre tecnologia"
+				]
+			}
+		}
+	},
+	{
+		"id": 55,
+		"nome": "Quitéria Ribeiro",
+		"foto": "https://picsum.photos/400/600?random=55",
+		"cargo": "Analista de BI (MicroStrategy)",
+		"skills_principais": [
+			"MicroStrategy",
+			"SQL Server",
+			"Modelagem Dimensional"
+		],
+		"detalhes": {
+			"pessoal_academico": {
+				"email": "quiteria.ribeiro@bi.com",
+				"telefone": "(11) 95432-5555",
+				"data_nascimento": "1982-10-01",
+				"formacao": "Sistemas de Informação, UNIP"
+			},
+			"experiencias_habilidades": {
+				"experiencia": "18 anos desenvolvendo relatórios e dashboards em plataformas de BI, com foco em MicroStrategy.",
+				"habilidades_tecnicas": [
+					"ETL Básico",
+					"Data Mining",
+					"Análise de Requisitos de Negócio"
+				],
+				"ferramentas": [
+					"MicroStrategy Developer/Web",
+					"Excel",
+					"SQL Management Studio"
+				]
+			},
+			"soft_skills_hobbies": {
+				"soft_skills": [
+					"Foco no Cliente",
+					"Organização",
+					"Comunicação com Stakeholders"
+				],
+				"hobbies": ["Jardinagem", "Música clássica", "Cozinhar"]
+			}
+		}
+	},
+	{
+		"id": 56,
+		"nome": "Renato Sampaio",
+		"foto": "https://picsum.photos/400/600?random=56",
+		"cargo": "Desenvolvedor Fullstack (Node.js/React)",
+		"skills_principais": ["Node.js", "React", "MongoDB"],
+		"detalhes": {
+			"pessoal_academico": {
+				"email": "renato.sampaio@full.com",
+				"telefone": "(11) 94321-6666",
+				"data_nascimento": "1995-03-22",
+				"formacao": "Tecnólogo em Desenvolvimento Web, Fatec"
+			},
+			"experiencias_habilidades": {
+				"experiencia": "4 anos construindo a arquitetura MERN para startups de tecnologia.",
+				"habilidades_tecnicas": [
+					"Express.js",
+					"Redux",
+					"Jest/Enzyme",
+					"Docker Compose"
+				],
+				"ferramentas": ["VS Code", "Postman", "MongoDB Compass", "Netlify"]
+			},
+			"soft_skills_hobbies": {
+				"soft_skills": [
+					"Velocidade de Execução",
+					"Resolução de Problemas",
+					"Colaboração"
+				],
+				"hobbies": ["Futebol", "Música (tocar guitarra)", "Jogos indie"]
+			}
+		}
+	},
+	{
+		"id": 57,
+		"nome": "Sofia Tavares",
+		"foto": "https://picsum.photos/400/600?random=57",
+		"cargo": "Analista de SEO Técnico",
+		"skills_principais": [
+			"SEO On-Page/Off-Page",
+			"Análise de Logs",
+			"Core Web Vitals"
+		],
+		"detalhes": {
+			"pessoal_academico": {
+				"email": "sofia.tavares@seo.com",
+				"telefone": "(11) 93210-7777",
+				"data_nascimento": "1993-09-01",
+				"formacao": "Marketing Digital, ESPM"
+			},
+			"experiencias_habilidades": {
+				"experiencia": "5 anos otimizando websites em larga escala, com foco na arquitetura do site e rastreamento.",
+				"habilidades_tecnicas": [
+					"Google Search Console",
+					"Ahrefs/Semrush",
+					"JavaScript Básico",
+					"Estrutura de Dados"
+				],
+				"ferramentas": ["Screaming Frog", "DeepCrawl", "Google Sheets"]
+			},
+			"soft_skills_hobbies": {
+				"soft_skills": [
+					"Pensamento Analítico",
+					"Foco em Detalhes",
+					"Persistência"
+				],
+				"hobbies": [
+					"Caminhada",
+					"Filmes independentes",
+					"Leitura de não-ficção"
+				]
+			}
+		}
+	},
+	{
+		"id": 58,
+		"nome": "Thiago Uchoa",
+		"foto": "https://picsum.photos/400/600?random=58",
+		"cargo": "Gerente de Projetos de Infraestrutura",
+		"skills_principais": [
+			"PMI/PMP",
+			"Infraestrutura de TI",
+			"Gestão de Fornecedores"
+		],
+		"detalhes": {
+			"pessoal_academico": {
+				"email": "thiago.uchoa@pm.com",
+				"telefone": "(11) 92109-8888",
+				"data_nascimento": "1980-04-10",
+				"formacao": "MBA em Gestão de TI, FGV"
+			},
+			"experiencias_habilidades": {
+				"experiencia": "20 anos gerenciando a implantação de data centers, redes e grandes projetos de migração de sistemas.",
+				"habilidades_tecnicas": [
+					"ITIL",
+					"Gestão de Orçamento",
+					"Análise de Risco",
+					"Metodologias Ágeis"
+				],
+				"ferramentas": ["MS Project", "Jira", "ServiceNow"]
+			},
+			"soft_skills_hobbies": {
+				"soft_skills": [
+					"Liderança",
+					"Planejamento Estratégico",
+					"Comunicação com o C-Level"
+				],
+				"hobbies": ["Pesca", "Cozinhar churrasco", "Viagens"]
+			}
+		}
+	},
+	{
+		"id": 59,
+		"nome": "Úrsula Vasconcelos",
+		"foto": "https://picsum.photos/400/600?random=59",
+		"cargo": "Desenvolvedora Mobile (React Native)",
+		"skills_principais": ["React Native", "TypeScript", "Redux"],
+		"detalhes": {
+			"pessoal_academico": {
+				"email": "ursula.vasconcelos@mobile.com",
+				"telefone": "(11) 91098-9999",
+				"data_nascimento": "1996-01-20",
+				"formacao": "Ciência da Computação, UFMG"
+			},
+			"experiencias_habilidades": {
+				"experiencia": "4 anos construindo e otimizando aplicativos cross-platform com foco em experiência nativa.",
+				"habilidades_tecnicas": [
+					"Expo",
+					"Testes (Jest/Enzyme)",
+					"Integração de APIs",
+					"Performance Tuning"
+				],
+				"ferramentas": ["VS Code", "Expo CLI", "Xcode/Android Studio Básico"]
+			},
+			"soft_skills_hobbies": {
+				"soft_skills": ["Inovação", "Qualidade de Código", "Resolução de Bugs"],
+				"hobbies": [
+					"Yoga",
+					"Filmes de arte",
+					"Leitura sobre desenvolvimento pessoal"
+				]
+			}
+		}
+	},
+	{
+		"id": 60,
+		"nome": "Vicente Xavier",
+		"foto": "https://picsum.photos/400/600?random=60",
+		"cargo": "Analista de Sistemas Pleno (Integrações)",
+		"skills_principais": ["API Management", "Integração de Sistemas", "SQL"],
+		"detalhes": {
+			"pessoal_academico": {
+				"email": "vicente.xavier@systems.com",
+				"telefone": "(11) 90987-0000",
+				"data_nascimento": "1990-12-12",
+				"formacao": "Sistemas de Informação, FEI"
+			},
+			"experiencias_habilidades": {
+				"experiencia": "7 anos desenhando e implementando integrações complexas entre sistemas legados e cloud.",
+				"habilidades_tecnicas": [
+					"SOAP/REST",
+					"MuleSoft/Azure Integration Services Básico",
+					"JSON/XML",
+					"Documentação"
+				],
+				"ferramentas": ["Postman", "Swagger", "Jira", "MS Visio"]
+			},
+			"soft_skills_hobbies": {
+				"soft_skills": [
+					"Raciocínio Lógico",
+					"Comunicação Técnica",
+					"Organização"
+				],
+				"hobbies": ["Caminhadas", "Fotografia de rua", "Música"]
+			}
+		}
+	}
+]
