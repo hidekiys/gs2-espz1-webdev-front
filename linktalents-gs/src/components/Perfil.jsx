@@ -3,10 +3,8 @@
 import { Button } from "@/components/ui/button";
 import {
 	Dialog,
-	DialogClose,
 	DialogContent,
 	DialogDescription,
-	DialogFooter,
 	DialogHeader,
 	DialogTitle,
 	DialogTrigger,
@@ -14,12 +12,21 @@ import {
 import { Avatar, AvatarFallback, AvatarImage } from "@/components/ui/avatar";
 import { Label } from "./ui/label";
 import { Badge } from "./ui/badge";
+import Chat from "./Chat";
+import { toast } from "sonner";
 
 export default function Perfil({ perfil }) {
+	const onRecommend = () => {
+		toast.success("Perfil recomendado com sucesso!");
+	};
+
 	return (
 		<Dialog>
 			<DialogTrigger asChild>
-				<Button variant="outline" className={"flex h-36 justify-baseline"}>
+				<Button
+					variant="outline"
+					className={"flex h-36 justify-baseline cursor-pointer"}
+				>
 					<Avatar className={"w-20 h-20"}>
 						<AvatarImage src={perfil.foto} />
 						<AvatarFallback>
@@ -147,8 +154,10 @@ export default function Perfil({ perfil }) {
 					</ul>
 				</div>
 				<div className="p-5 border rounded-xl gap-2 flex flex-col">
-					<Button>Recomendar Perfil</Button>
-					<Button>Enviar Mensagem</Button>
+					<Button onClick={() => onRecommend()} className={"cursor-pointer"}>
+						Recomendar Perfil
+					</Button>
+					<Chat perfil={perfil} />
 				</div>
 			</DialogContent>
 		</Dialog>
